@@ -1,0 +1,7 @@
+.env
+venv/
+Include
+Scripts
+Lib
+*.pyc
+__pycache__/
